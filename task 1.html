@@ -1,0 +1,150 @@
+<<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My index</title>
+    <style>
+        body {
+            font-family: Times, "Times New Roman", serif;
+            margin: 20px;
+            color: #000000;
+            background-color: #ffffff;
+        }
+
+        /* Main Heading Styling */
+        .main-title {
+            color: red;
+            text-align: center;
+            font-weight: bold;
+            font-style: italic;
+            font-size: 2.2rem;
+            margin-top: 15px;
+            margin-bottom: 25px;
+        }
+
+        /* Subheading Styling */
+        .sub-title {
+            text-align: center;
+            font-weight: bold;
+            font-size: 1.25rem;
+            margin-bottom: 10px;
+        }
+
+        /* Paragraph Styling */
+        .lorem-text {
+            text-align: center;
+            max-width: 95%;
+            margin: 0 auto 30px auto;
+            font-size: 1rem;
+            line-height: 1.3;
+        }
+
+        /* Horizontal Divider Rule */
+        hr {
+            border: none;
+            border-top: 1px solid #7d7d7d;
+            margin: 20px 0 25px 0;
+        }
+
+        /* Tasks Section Title */
+        .tasks-heading {
+            font-weight: bold;
+            text-decoration: underline;
+            font-size: 1.4rem;
+            letter-spacing: 1px;
+            margin-bottom: 15px;
+        }
+
+        /* Custom List Styling to replicate exact screenshot hierarchy */
+        ul.main-list {
+            list-style-type: square;
+            padding-left: 25px;
+            line-height: 1.4;
+        }
+
+        .task-red {
+            color: red;
+            font-weight: bold;
+        }
+
+        .task-bold {
+            font-weight: bold;
+        }
+
+        /* Level 2 Ordered List (Roman numerals) */
+        ol.roman-list {
+            list-style-type: lower-roman;
+            padding-left: 25px;
+            color: blue;
+            font-weight: bold;
+        }
+
+        ol.roman-list > li {
+            color: blue;
+        }
+
+        /* Level 3 Square Sub-list (Green text) */
+        ul.green-list {
+            list-style-type: square;
+            padding-left: 20px;
+            color: green;
+        }
+
+        ul.green-list > li {
+            color: green;
+            font-weight: bold;
+        }
+
+        /* Link Styling */
+        a.task-link {
+            color: blue;
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Main Title -->
+    <h1 class="main-title">This my First website</h1>
+
+    <!-- Subheading Text -->
+    <div class="sub-title">
+        this text is bold with size 5 The standard Lorem Ipsum passage
+    </div>
+
+    <!-- Lorem Ipsum Quote Block -->
+    <p class="lorem-text">
+        "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+    </p>
+
+    <!-- Horizontal Divider Line -->
+    <hr>
+
+    <!-- Tasks Section Title -->
+    <div class="tasks-heading">TASKS</div>
+
+    <!-- Main Task List Structure -->
+    <ul class="main-list">
+        <li><span class="task-bold">first task</span></li>
+        <li class="task-red">
+            second task
+            <ol class="roman-list">
+                <li>
+                    nested item
+                    <ul class="green-list">
+                        <li>nested item</li>
+                        <li>nested item</li>
+                    </ul>
+                </li>
+                <li>nested item</li>
+            </ol>
+        </li>
+        <li>
+            <span class="task-bold">third task==&gt;&gt;</span> 
+            <a href="page2.html#end" class="task-link">click here</a>
+        </li>
+    </ul>
+
+</body>
+</html>

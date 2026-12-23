@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Registration</title>
+</head>
+
+<body>
+
+    <h1 align="center">Registration</h1>
+
+    <form action="Thankyou.html" method="get">
+        <!-- Hidden User ID field -->
+        <input type="hidden" name="user_id" value="12345">
+
+        <table border="1" align="center" width="600" cellpadding="8" cellspacing="0">
+            <!-- Section 1: Personal Data -->
+            <tr>
+                <th colspan="2">Personal Data</th>
+            </tr>
+            <tr>
+                <td><label for="fname">First Name</label></td>
+                <td>
+                    <input type="text" id="fname" name="first_name" required pattern="[A-Za-z]+" title="First name must contain only letters.">
+                </td>
+            </tr>
+            <tr>
+                <td><label for="lname">Last Name</label></td>
+                <td>
+                    <input type="text" id="lname" name="last_name" required pattern="[A-Za-z]+" title="Last name must contain only letters.">
+                </td>
+            </tr>
+            <tr>
+                <td><label for="email">Email</label></td>
+                <td>
+                    <input type="email" id="email" name="email" placeholder="example@domain.com" required>
+                </td>
+            </tr>
+            <tr>
+                <td><label for="password">Password</label></td>
+                <td>
+                    <input type="password" id="password" name="password" placeholder="********" required pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z])(?=.*[\W_]).{8,}" title="Must be at least 8 characters and include an uppercase letter, a lowercase letter, a number, and a special character.">
+                </td>
+            </tr>
+            <tr>
+                <td><label for="repeat_password">Repeat Password</label></td>
+                <td>
+                    <input type="password" id="repeat_password" name="repeat_password" placeholder="********" required pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z])(?=.*[\W_]).{8,}" title="Must be at least 8 characters and include an uppercase letter, a lowercase letter, a number, and a special character.">
+                </td>
+            </tr>
+            <tr>
+                <td><label for="phone">Phone Number</label></td>
+                <td>
+                    <input type="tel" id="phone" name="phone" placeholder="01012345678" required pattern="^(010|011|012|015)[0-9]{8}$" title="Must be a valid 11-digit Egyptian phone number starting with 010, 011, 012, or 015.">
+                </td>
+            </tr>
+            <tr>
+                <td><label for="gpa">GPA</label></td>
+                <td>
+                    <input type="number" id="gpa" name="gpa" min="0.0" max="4.0" step="0.1" placeholder="e.g., 3.5" required>
+                </td>
+            </tr>
+            <tr>
+                <td><label for="dob">Date of Birth</label></td>
+                <td>
+                    <input type="date" id="dob" name="dob">
+                </td>
+            </tr>
+            <tr>
+                <td><label for="picture">Upload Picture</label></td>
+                <td>
+                    <input type="file" id="picture" name="picture" accept="image/*">
+                </td>
+            </tr>
+            <tr>
+                <td>Gender</td>
+                <td>
+                    <input type="radio" id="male" name="gender" value="Male">
+                    <label for="male">Male</label><br>
+                    <input type="radio" id="female" name="gender" value="Female">
+                    <label for="female">Female</label>
+                </td>
+            </tr>
+            <tr>
+                <td><label for="faculty">Faculty</label></td>
+                <td>
+                    <select id="faculty" name="faculty">
+                        <option value="Computer Science">Computer Science</option>
+                        <option value="Engineering">Engineering</option>
+                        <option value="Business">Business</option>
+                        <option value="Medicine">Medicine</option>
+                        <option value="Pharmacy">Pharmacy</option>
+                    </select>
+                </td>
+            </tr>
+
+            <!-- Section 2: Interests -->
+            <tr>
+                <th colspan="2">Interests</th>
+            </tr>
+            <tr>
+                <td>
+                    <input type="checkbox" id="programming" name="interests" value="Programming">
+                    <label for="programming">Programming</label>
+                </td>
+                <td>
+                    <input type="checkbox" id="drawing" name="interests" value="Drawing">
+                    <label for="drawing">Drawing</label>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <input type="checkbox" id="reading" name="interests" value="Reading">
+                    <label for="reading">Reading</label>
+                </td>
+                <td>
+                    <input type="checkbox" id="football" name="interests" value="Playing Football">
+                    <label for="football">Playing Football</label>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <input type="checkbox" id="swimming" name="interests" value="Swimming">
+                    <label for="swimming">Swimming</label>
+                </td>
+                <td>
+                    <input type="checkbox" id="music" name="interests" value="Music">
+                    <label for="music">Music</label>
+                </td>
+            </tr>
+
+            <!-- Section 3: About You -->
+            <tr>
+                <th colspan="2">About you</th>
+            </tr>
+            <tr>
+                <td colspan="2" align="center">
+                    <textarea name="about" rows="4" cols="65"></textarea>
+                </td>
+            </tr>
+
+            <!-- Section 4: Buttons -->
+            <tr>
+                <td colspan="2" align="center">
+                    <input type="submit" value="Ok">
+                    <input type="reset" value="Cancel">
+                </td>
+            </tr>
+        </table>
+
+        <p align="center">
+            <input type="checkbox" id="terms" name="terms" required>
+            <a href="terms.html" target="_blank">I agreed to all terms and conditions</a>
+        </p>
+    </form>
+
+</body>
+
+</html>
